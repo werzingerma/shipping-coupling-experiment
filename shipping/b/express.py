@@ -1,4 +1,4 @@
-LABELS = {"shop": "Expressversand", "counter": "EXP"}
+LABELS = {"shop": "Am nächsten Werktag", "counter": "EXP"}
 
 
 def quote(channel, subtotal):
