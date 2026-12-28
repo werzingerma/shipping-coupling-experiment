@@ -2,5 +2,5 @@ LABELS = {"shop": "Expressversand", "counter": "EXP"}
 
 
 def quote(channel, subtotal):
-    base = 990
+    base = 890
     return base, LABELS[channel]
