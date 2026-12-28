@@ -5,4 +5,6 @@ def quote(method, subtotal):
         return 990, "EXP"
     if method == "pickup":
         return 0, "ABH"
+    if method == "bike":
+        return 690, "RAD"
     raise KeyError(method)

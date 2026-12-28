@@ -4,6 +4,7 @@ LABELS = {
     "standard": "STD",
     "express": "EXP",
     "pickup": "ABH",
+    "bike": "RAD",
 }
 
 

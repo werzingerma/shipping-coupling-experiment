@@ -5,4 +5,6 @@ def fee(method, subtotal):
         return 990
     if method == "pickup":
         return 0
+    if method == "bike":
+        return 690
     raise KeyError(method)

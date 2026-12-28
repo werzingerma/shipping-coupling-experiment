@@ -1,9 +1,10 @@
-from . import express, pickup, standard
+from . import bike, express, pickup, standard
 
 METHODS = {
     "standard": standard.quote,
     "express": express.quote,
     "pickup": pickup.quote,
+    "bike": bike.quote,
 }
 
 

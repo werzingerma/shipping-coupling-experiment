@@ -4,6 +4,7 @@ LABELS = {
     "standard": "Standardversand",
     "express": "Expressversand",
     "pickup": "Abholung",
+    "bike": "Fahrradkurier",
 }
 
 
