@@ -1,0 +1,9 @@
+left,right,together,left_changes,right_changes
+shipping/a/counter.py,shipping/a/shop.py,5,5,6
+shipping/b/__init__.py,shipping/b/bike.py,1,1,1
+shipping/b/express.py,shipping/b/pickup.py,1,4,1
+shipping/b/express.py,shipping/b/standard.py,2,4,3
+shipping/b/pickup.py,shipping/b/standard.py,1,1,3
+shipping/c/counter.py,shipping/c/shop.py,2,2,3
+shipping/c/counter.py,shipping/c/tariff.py,2,2,5
+shipping/c/shop.py,shipping/c/tariff.py,2,3,5

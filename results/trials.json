@@ -1,0 +1,6781 @@
+{
+  "base/a": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "base/b": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "base/c": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E01/a": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E01/a/counter.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "counter",
+          "standard",
+          5000
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5001
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5500
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5999
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      }
+    ],
+    "split_prices": [
+      {
+        "method": "standard",
+        "total": 5000,
+        "shop": 490,
+        "counter": 0
+      },
+      {
+        "method": "standard",
+        "total": 5001,
+        "shop": 490,
+        "counter": 0
+      },
+      {
+        "method": "standard",
+        "total": 5500,
+        "shop": 490,
+        "counter": 0
+      },
+      {
+        "method": "standard",
+        "total": 5999,
+        "shop": 490,
+        "counter": 0
+      }
+    ]
+  },
+  "E01/a/shop.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      }
+    ],
+    "split_prices": [
+      {
+        "method": "standard",
+        "total": 5000,
+        "shop": 0,
+        "counter": 490
+      },
+      {
+        "method": "standard",
+        "total": 5001,
+        "shop": 0,
+        "counter": 490
+      },
+      {
+        "method": "standard",
+        "total": 5500,
+        "shop": 0,
+        "counter": 490
+      },
+      {
+        "method": "standard",
+        "total": 5999,
+        "shop": 0,
+        "counter": 490
+      }
+    ]
+  },
+  "E01/b": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E01/b/standard.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5000
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5001
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5500
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5999
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E01/c": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E01/c/tariff.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          490,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5000
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5001
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5500
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5999
+        ],
+        "expected": [
+          490,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E02/a": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E02/a/counter.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": [
+      {
+        "method": "express",
+        "total": 0,
+        "shop": 890,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 4999,
+        "shop": 890,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 5000,
+        "shop": 890,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 5001,
+        "shop": 890,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 5500,
+        "shop": 890,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 5999,
+        "shop": 890,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 6000,
+        "shop": 890,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 6001,
+        "shop": 890,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 20000,
+        "shop": 890,
+        "counter": 990
+      }
+    ]
+  },
+  "E02/a/shop.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      }
+    ],
+    "split_prices": [
+      {
+        "method": "express",
+        "total": 0,
+        "shop": 990,
+        "counter": 890
+      },
+      {
+        "method": "express",
+        "total": 4999,
+        "shop": 990,
+        "counter": 890
+      },
+      {
+        "method": "express",
+        "total": 5000,
+        "shop": 990,
+        "counter": 890
+      },
+      {
+        "method": "express",
+        "total": 5001,
+        "shop": 990,
+        "counter": 890
+      },
+      {
+        "method": "express",
+        "total": 5500,
+        "shop": 990,
+        "counter": 890
+      },
+      {
+        "method": "express",
+        "total": 5999,
+        "shop": 990,
+        "counter": 890
+      },
+      {
+        "method": "express",
+        "total": 6000,
+        "shop": 990,
+        "counter": 890
+      },
+      {
+        "method": "express",
+        "total": 6001,
+        "shop": 990,
+        "counter": 890
+      },
+      {
+        "method": "express",
+        "total": 20000,
+        "shop": 990,
+        "counter": 890
+      }
+    ]
+  },
+  "E02/b": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E02/b/express.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E02/c": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E02/c/tariff.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          890,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          890,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E03/a": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E03/a/shop.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          0
+        ],
+        "expected": [
+          490,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          0
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          4999
+        ],
+        "expected": [
+          490,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          4999
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5001
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5500
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5999
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          6000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6001
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          6001
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          20000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          20000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E03/b": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E03/b/express.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E03/b/pickup.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "pickup",
+          0
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          4999
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5001
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5500
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5999
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          6000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          6001
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          20000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E03/b/standard.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          0
+        ],
+        "expected": [
+          490,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          4999
+        ],
+        "expected": [
+          490,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6001
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          20000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E03/c": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E03/c/shop.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          0
+        ],
+        "expected": [
+          490,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          0
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          4999
+        ],
+        "expected": [
+          490,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          4999
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5001
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5500
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          5999
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          6000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6001
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          6001
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          20000
+        ],
+        "expected": [
+          0,
+          "In 3 bis 5 Tagen"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          990,
+          "Am nächsten Werktag"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "pickup",
+          20000
+        ],
+        "expected": [
+          0,
+          "Im Laden abholen"
+        ],
+        "observed": [
+          0,
+          "Abholung"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E04/a": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [],
+    "split_prices": []
+  },
+  "E04/a/counter.py": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [
+      {
+        "args": [
+          "counter",
+          "bike",
+          0
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          4999
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5001
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5500
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5999
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          6000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          6001
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          20000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      }
+    ],
+    "split_prices": []
+  },
+  "E04/a/shop.py": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "bike",
+          0
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          4999
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5001
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5500
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5999
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          6000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          6001
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          20000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      }
+    ],
+    "split_prices": []
+  },
+  "E04/b": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [],
+    "split_prices": []
+  },
+  "E04/b/__init__.py": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "bike",
+          0
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          4999
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5001
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5500
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5999
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          6000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          6001
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          20000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          0
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          4999
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5001
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5500
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5999
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          6000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          6001
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          20000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      }
+    ],
+    "split_prices": []
+  },
+  "E04/b/bike.py": {
+    "import_error": true,
+    "checked": 0,
+    "errors": [],
+    "split_prices": []
+  },
+  "E04/c": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [],
+    "split_prices": []
+  },
+  "E04/c/counter.py": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [
+      {
+        "args": [
+          "counter",
+          "bike",
+          0
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          4999
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5001
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5500
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5999
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          6000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          6001
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          20000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      }
+    ],
+    "split_prices": []
+  },
+  "E04/c/shop.py": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "bike",
+          0
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          4999
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5001
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5500
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5999
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          6000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          6001
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          20000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      }
+    ],
+    "split_prices": []
+  },
+  "E04/c/tariff.py": {
+    "import_error": false,
+    "checked": 72,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "bike",
+          0
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          4999
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5001
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5500
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          5999
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          6000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          6001
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "shop",
+          "bike",
+          20000
+        ],
+        "expected": [
+          690,
+          "Fahrradkurier"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          0
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          4999
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5001
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5500
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          5999
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          6000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          6001
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      },
+      {
+        "args": [
+          "counter",
+          "bike",
+          20000
+        ],
+        "expected": [
+          690,
+          "RAD"
+        ],
+        "observed": "KeyError"
+      }
+    ],
+    "split_prices": []
+  },
+  "E05/a": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E05/a/counter.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": [
+      {
+        "method": "express",
+        "total": 0,
+        "shop": 1290,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 4999,
+        "shop": 1290,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 5000,
+        "shop": 1290,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 5001,
+        "shop": 1290,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 5500,
+        "shop": 1290,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 5999,
+        "shop": 1290,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 6000,
+        "shop": 1290,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 6001,
+        "shop": 1290,
+        "counter": 990
+      },
+      {
+        "method": "express",
+        "total": 20000,
+        "shop": 1290,
+        "counter": 990
+      }
+    ]
+  },
+  "E05/a/shop.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      }
+    ],
+    "split_prices": [
+      {
+        "method": "express",
+        "total": 0,
+        "shop": 990,
+        "counter": 1290
+      },
+      {
+        "method": "express",
+        "total": 4999,
+        "shop": 990,
+        "counter": 1290
+      },
+      {
+        "method": "express",
+        "total": 5000,
+        "shop": 990,
+        "counter": 1290
+      },
+      {
+        "method": "express",
+        "total": 5001,
+        "shop": 990,
+        "counter": 1290
+      },
+      {
+        "method": "express",
+        "total": 5500,
+        "shop": 990,
+        "counter": 1290
+      },
+      {
+        "method": "express",
+        "total": 5999,
+        "shop": 990,
+        "counter": 1290
+      },
+      {
+        "method": "express",
+        "total": 6000,
+        "shop": 990,
+        "counter": 1290
+      },
+      {
+        "method": "express",
+        "total": 6001,
+        "shop": 990,
+        "counter": 1290
+      },
+      {
+        "method": "express",
+        "total": 20000,
+        "shop": 990,
+        "counter": 1290
+      }
+    ]
+  },
+  "E05/b": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E05/b/express.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E05/c": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E05/c/counter.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          1290,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E05/c/shop.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          1290,
+          "Expressversand"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E05/c/tariff.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          1290,
+          "Morgen bis 12 Uhr"
+        ],
+        "observed": [
+          990,
+          "Morgen bis 12 Uhr"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          1290,
+          "E12"
+        ],
+        "observed": [
+          990,
+          "E12"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E06/a": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E06/a/counter.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "counter",
+          "standard",
+          0
+        ],
+        "expected": [
+          590,
+          "STD"
+        ],
+        "observed": [
+          490,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          4999
+        ],
+        "expected": [
+          590,
+          "STD"
+        ],
+        "observed": [
+          490,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5001
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5500
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5999
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          6000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          6001
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          20000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": [
+      {
+        "method": "standard",
+        "total": 0,
+        "shop": 590,
+        "counter": 490
+      },
+      {
+        "method": "express",
+        "total": 0,
+        "shop": 1090,
+        "counter": 990
+      },
+      {
+        "method": "standard",
+        "total": 4999,
+        "shop": 590,
+        "counter": 490
+      },
+      {
+        "method": "express",
+        "total": 4999,
+        "shop": 1090,
+        "counter": 990
+      },
+      {
+        "method": "standard",
+        "total": 5000,
+        "shop": 100,
+        "counter": 0
+      },
+      {
+        "method": "express",
+        "total": 5000,
+        "shop": 1090,
+        "counter": 990
+      },
+      {
+        "method": "standard",
+        "total": 5001,
+        "shop": 100,
+        "counter": 0
+      },
+      {
+        "method": "express",
+        "total": 5001,
+        "shop": 1090,
+        "counter": 990
+      },
+      {
+        "method": "standard",
+        "total": 5500,
+        "shop": 100,
+        "counter": 0
+      },
+      {
+        "method": "express",
+        "total": 5500,
+        "shop": 1090,
+        "counter": 990
+      },
+      {
+        "method": "standard",
+        "total": 5999,
+        "shop": 100,
+        "counter": 0
+      },
+      {
+        "method": "express",
+        "total": 5999,
+        "shop": 1090,
+        "counter": 990
+      },
+      {
+        "method": "standard",
+        "total": 6000,
+        "shop": 100,
+        "counter": 0
+      },
+      {
+        "method": "express",
+        "total": 6000,
+        "shop": 1090,
+        "counter": 990
+      },
+      {
+        "method": "standard",
+        "total": 6001,
+        "shop": 100,
+        "counter": 0
+      },
+      {
+        "method": "express",
+        "total": 6001,
+        "shop": 1090,
+        "counter": 990
+      },
+      {
+        "method": "standard",
+        "total": 20000,
+        "shop": 100,
+        "counter": 0
+      },
+      {
+        "method": "express",
+        "total": 20000,
+        "shop": 1090,
+        "counter": 990
+      }
+    ]
+  },
+  "E06/a/shop.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          0
+        ],
+        "expected": [
+          590,
+          "Standardversand"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          4999
+        ],
+        "expected": [
+          590,
+          "Standardversand"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6001
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          20000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      }
+    ],
+    "split_prices": [
+      {
+        "method": "standard",
+        "total": 0,
+        "shop": 490,
+        "counter": 590
+      },
+      {
+        "method": "express",
+        "total": 0,
+        "shop": 990,
+        "counter": 1090
+      },
+      {
+        "method": "standard",
+        "total": 4999,
+        "shop": 490,
+        "counter": 590
+      },
+      {
+        "method": "express",
+        "total": 4999,
+        "shop": 990,
+        "counter": 1090
+      },
+      {
+        "method": "standard",
+        "total": 5000,
+        "shop": 0,
+        "counter": 100
+      },
+      {
+        "method": "express",
+        "total": 5000,
+        "shop": 990,
+        "counter": 1090
+      },
+      {
+        "method": "standard",
+        "total": 5001,
+        "shop": 0,
+        "counter": 100
+      },
+      {
+        "method": "express",
+        "total": 5001,
+        "shop": 990,
+        "counter": 1090
+      },
+      {
+        "method": "standard",
+        "total": 5500,
+        "shop": 0,
+        "counter": 100
+      },
+      {
+        "method": "express",
+        "total": 5500,
+        "shop": 990,
+        "counter": 1090
+      },
+      {
+        "method": "standard",
+        "total": 5999,
+        "shop": 0,
+        "counter": 100
+      },
+      {
+        "method": "express",
+        "total": 5999,
+        "shop": 990,
+        "counter": 1090
+      },
+      {
+        "method": "standard",
+        "total": 6000,
+        "shop": 0,
+        "counter": 100
+      },
+      {
+        "method": "express",
+        "total": 6000,
+        "shop": 990,
+        "counter": 1090
+      },
+      {
+        "method": "standard",
+        "total": 6001,
+        "shop": 0,
+        "counter": 100
+      },
+      {
+        "method": "express",
+        "total": 6001,
+        "shop": 990,
+        "counter": 1090
+      },
+      {
+        "method": "standard",
+        "total": 20000,
+        "shop": 0,
+        "counter": 100
+      },
+      {
+        "method": "express",
+        "total": 20000,
+        "shop": 990,
+        "counter": 1090
+      }
+    ]
+  },
+  "E06/b": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E06/b/express.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E06/b/standard.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          0
+        ],
+        "expected": [
+          590,
+          "Standardversand"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          4999
+        ],
+        "expected": [
+          590,
+          "Standardversand"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6001
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          20000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          0
+        ],
+        "expected": [
+          590,
+          "STD"
+        ],
+        "observed": [
+          490,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          4999
+        ],
+        "expected": [
+          590,
+          "STD"
+        ],
+        "observed": [
+          490,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5001
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5500
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5999
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          6000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          6001
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          20000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      }
+    ],
+    "split_prices": []
+  },
+  "E06/c": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [],
+    "split_prices": []
+  },
+  "E06/c/tariff.py": {
+    "import_error": false,
+    "checked": 54,
+    "errors": [
+      {
+        "args": [
+          "shop",
+          "standard",
+          0
+        ],
+        "expected": [
+          590,
+          "Standardversand"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          0
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          4999
+        ],
+        "expected": [
+          590,
+          "Standardversand"
+        ],
+        "observed": [
+          490,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          4999
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5001
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5001
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5500
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5500
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          5999
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          5999
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          6001
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          6001
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "standard",
+          20000
+        ],
+        "expected": [
+          100,
+          "Standardversand"
+        ],
+        "observed": [
+          0,
+          "Standardversand"
+        ]
+      },
+      {
+        "args": [
+          "shop",
+          "express",
+          20000
+        ],
+        "expected": [
+          1090,
+          "Expressversand"
+        ],
+        "observed": [
+          990,
+          "Expressversand"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          0
+        ],
+        "expected": [
+          590,
+          "STD"
+        ],
+        "observed": [
+          490,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          0
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          4999
+        ],
+        "expected": [
+          590,
+          "STD"
+        ],
+        "observed": [
+          490,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          4999
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5001
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5001
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5500
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5500
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          5999
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          5999
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          6000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          6001
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          6001
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "standard",
+          20000
+        ],
+        "expected": [
+          100,
+          "STD"
+        ],
+        "observed": [
+          0,
+          "STD"
+        ]
+      },
+      {
+        "args": [
+          "counter",
+          "express",
+          20000
+        ],
+        "expected": [
+          1090,
+          "EXP"
+        ],
+        "observed": [
+          990,
+          "EXP"
+        ]
+      }
+    ],
+    "split_prices": []
+  }
+}
