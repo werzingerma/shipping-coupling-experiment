@@ -2,7 +2,7 @@ from .tariff import fee
 
 LABELS = {
     "standard": "Standardversand",
-    "express": "Expressversand",
+    "express": "Morgen bis 12 Uhr",
     "pickup": "Abholung",
 }
 

@@ -2,7 +2,7 @@ from .tariff import fee
 
 LABELS = {
     "standard": "STD",
-    "express": "EXP",
+    "express": "E12",
     "pickup": "ABH",
 }
 
